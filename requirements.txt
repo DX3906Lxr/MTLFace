@@ -1,0 +1,19 @@
+# MTLFace 依赖
+# 安装: pip install -r requirements.txt
+# PyTorch 请单独安装（根据 CUDA 版本）:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+torch>=2.0.0
+torchvision>=0.15.0
+tqdm>=4.65.0
+pandas>=1.5.0
+numpy>=1.23.0
+Pillow>=9.0.0
+opencv-python>=4.7.0
+scipy>=1.10.0
+
+# API 服务
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+pydantic>=2.0.0
+python-multipart>=0.0.6
